@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [Creating a New Project](#creating-a-new-project)
-* [Duplicating a Project](#duplicating-a-project)
+* [Cloning a Project](#cloning-a-project)
 * [Editing a Project's Title, Shelfmark or Date](#editing-a-projects-title-shelfmark-or-date)
 * [Deleting a Project](#deleting-a-project)
 
