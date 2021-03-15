@@ -14,14 +14,14 @@
 
 # The Global Idea
 
-Viscoll models the collation structure of a manuscript by decomposing it into the following entities:
+VCEditor models the collation structure of a manuscript by decomposing it into the following entities:
 
 * _Group:_ Any ordered set of leaves and/or subgroups bound in a cohesive unit. This can represent quires, chapters, sections, etc.
 * _Leaf:_ One single sheet of writing material extending outwards from the bound spine, with a recto side (upper) and a verso side (lower). Note that Viscoll treats a bifolium as two leaves associated with each other via a special "conjoined to" relationship.
 * _Side:_ One side of a leaf. Can be recto (upper) or verso (lower).
-* _Note:_ A reusable tag with a title and description that can be applied to any number of groups, leaves and/or sides.
+* _Term:_ A reusable tag with a title and description that can be applied to any number of groups, leaves and/or sides. Terms are organized into taxonomies. Taxonomies and terms can be configured in the TAXONOMIES tag on the left.
 
-After building the collation, Viscoll can produce a diagram in image form, a data dump in JSON form for backup, or an export in XML form for use with other related tools of [the Viscoll family](https://github.com/leoba/VisColl).
+Once a collation is built, VCEditor can export it in several formats: JSON, VisColl XML, a full diagram in PNG, SVG (individual files for each quire), a text file with collation formulas [although this isn't working at the moment], or HTML for presenting on a website.
 
 # The Viscoll Collation Workspace
 
@@ -29,14 +29,14 @@ The Viscoll collation workspace features three visualization modes.
 
 ## Visual Mode
 
-This mode allows you to build your collation in on a visual map.
+This mode allows you to build your collation on a visual map.
 
 /images/viscoll-collations-mode-01.png
 
 1.  The interactive visual map.
-2.  An active selected leaf.
-3.  Editable properties of the selected leaf.
-4.  Actions applicable to the leaf (adding groups/leaves next to the leaf, delete the leaf)
+2.  An active selected leaf or side of the leaf.
+3.  Editable properties of the selected leaf or side of the leaf.
+4.  Actions applicable to the leaf or side of the leaf (adding groups/leaves next to the leaf, delete the leaf)
 
 ## Tabular Mode
 
@@ -65,11 +65,11 @@ To select a group or leaf, simply click on it. Clicking again deselects it.
 
 To select multiple groups or leaves (type cannot be mixed), you can do one of the following:
 
-* By holding down Shift while clicking on two groups/leaves spaced apart. This will select all groups/leaves in the range, including both ends.
-* By holding down Ctrl while clicking on multiple groups/leaves/sides. This will select all the groups/leaves/sides you clicked on.
+* By holding down Shift while clicking on two groups/leaves that are not consecutive. This will select all groups/leaves in the range, including the ones that are selected.
+* By holding down Ctrl while clicking on multiple groups/leaves/sides, which may or may not be consecutive. This will select all the groups/leaves/sides you clicked on.
 * By selecting an option under "Selector" in the side menu. This will select all entities in the project specified by the option you chose.
 
-# Adding and Deleting Groups
+# Adding and Deleting Subquires
 
 To add a new group to an empty project, select "Add New Group" in Visual or Tabular Mode.
 
@@ -101,7 +101,7 @@ Conjoins describe the contiguous attachment of pages within a quire. By default,
 
 [[/images/viscoll-conjoins-01.png]]
 
-To conjoin a series of unconjoined leaves, select them in Visual or Tabular Mode, then click "Conjoin Selected Leaves". Note that if there is an odd number of selected leaves, the middle leaf will be left unconjoined.
+To conjoin a series of unconjoined leaves, select them in Visual or Tabular Mode, then click "Conjoin Selected Leaves". Note that if there is an odd number of selected leaves, the middle leaf will be left unconjoined. You can also recalculate collation in a quire if you have added unconjoined leaves. Select all of the leaves in the quire (not the quire, but the leaves) and then click "Conjoin Leaves." It will recollate the whole quire. If there is an odd leaf it will be placed in the middle of the quire..
 
 [[/images/viscoll-conjoins-02.png]]
 
@@ -139,7 +139,7 @@ Sewing and tacketing are special attributes applied to conjoined leaves within a
 
 ### In Visual Mode
 
-Select a group of conjoined leaves, then click the + button for sewing or tacketing.
+Select a quire or subquire (you have to select the entire quire to do it, not leaves), then click the + button for sewing or tacketing.
 
 [[/images/viscoll-edit-attributes-02.png]]
 
@@ -159,7 +159,7 @@ Specify the starting and ending leaves, then click "Submit".
 
 # Tabulating Leaf Attributes
 
-In Tabular Mode, you can view leaf properties in table form. Select any leaf, then click on the eye icon next to an attribute to toggle it. Its value across all leaves will be shown as a table column.
+In Tabular Mode, you can view leaf properties in table form. Select any leaf, then click on the eye icon next to an attribute to toggle it. Its value across all leaves will be shown as a column in the table.
 
 [[/images/viscoll-tabulate-attributes-01.png]]
 
@@ -169,7 +169,7 @@ To hide the attribute column again, click on the eye icon again.
 
 In all three modes, you can use the attribute filter to quickly find highlight and select groups, leaves, sides and/or notes.
 
-To toggle the attribute filter, click "Filter" on the top bar.
+To toggle the attribute filter, click on the filter icon on the top bar.
 
 [[/images/viscoll-filter-01.png]]
 
@@ -190,6 +190,6 @@ As soon as you complete your first filtering condition, the view will automatica
 
 [[/images/viscoll-filter-03.png]]
 
-Once you are done with the filter and wish to return to a normal view, click "Clear Filter" to reset the conditions, then click "Hide Filter".
+Once you are done with the filter and wish to return to a normal view, click "Clear Filter" to reset the conditions, then click on the filter icon.
 
 [[/images/viscoll-filter-04.png]]
