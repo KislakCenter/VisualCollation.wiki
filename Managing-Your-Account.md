@@ -30,7 +30,7 @@ If you cannot sign into your account due to a forgotten password, select "Forgot
 
 Then enter your email and select "Submit" or press ENTER.
 
-[[/images/viscoll-forgot-account-02.png]]
+[[/images/viscoll-login-account-02.png]]
 
 You should then receive an email similar to the following:
 
