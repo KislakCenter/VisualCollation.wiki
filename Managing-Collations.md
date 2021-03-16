@@ -9,7 +9,7 @@
 * [Generating Folio or Page Numbers](#generating-folio-or-page-numbers)
 * [Editing Attributes](#editing-attributes)
 * [Sewing and Tacketing](#sewing-and-tacketing)
-* [Tabulating Leaf Attributes](s#tabulating-leaf-attributes)
+* [Tabulating Leaf Attributes](#tabulating-leaf-attributes)
 * [Filtering](#filtering)
 
 # The Global Idea
