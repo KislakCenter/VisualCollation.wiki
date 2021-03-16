@@ -139,6 +139,20 @@ Select "Folio numbers" or "Page numbers", then specify the value that you want t
 
 [[/images/generate_folio-page_02.png]]
 
+/images/generate_folio-page_03.png
+
+You can also renumber leaves, for example if you have added leaves or subquires. The process is the same: select all the leaves you want to renumber (you can renumber the entire manuscript, or only start with the unnumbered leaves and renumber to the end), then select the "Generate Folio/Page Numbers" button.
+
+/images/generate_folio-page_04.png
+
+Select "Folio numbers" or "Page numbers", then specify the value that you want to start the folio/page numbers with and then select "Submit".
+
+/images/generate_folio-page_05.png
+
+/images/generate_folio-page_06.png
+
+You can also edit individual folio or page numbers as attributes, see the next section.
+
 # Editing Attributes
 
 To edit attributes, select a group, leaf or side, then simply select new values for attributes on the attributes you wish to change. Your changes will be saved automatically.
