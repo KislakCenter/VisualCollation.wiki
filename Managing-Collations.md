@@ -75,7 +75,7 @@ To add a new quire to an empty project, select "Add New Group" in Visual or Tabu
 
 [[/images/viscoll-add-group-00.png]]
 
-To add a new quire to an existing project, select a quire and click "Add", then specify whether you would like to add a new group above or below the selected quire.
+To add a new quire to an existing project, select a quire and click "Add", then specify whether you would like to add a new quire above or below the selected quire.
 
 [[/images/viscoll-add-group-01.png]]
 
