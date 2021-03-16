@@ -93,6 +93,10 @@ Specify how many leaves are in the quire and whether it is conjoined. Finish by 
 
 [[/images/viscoll-add-group-05.png]]
 
+To delete a quire or a subquire, select it and click "Delete".
+
+/images/viscoll-delete-group-01.png
+
 # Adding and Deleting Leaves
 
 To add new leaves, select a group in Visual or Tabular Mode, then select "Add" > "Add Leaf(s) Inside".
@@ -102,6 +106,10 @@ To add new leaves, select a group in Visual or Tabular Mode, then select "Add" >
 Specify the number of leaves to insert and whether they are conjoined, then select "Submit".
 
 [[/images/viscoll-add-leaf-02.png]]
+
+/images/viscoll-add-leaf-03.png
+
+When you add groups of leaves, vs. adding subquires, leaves are always added at the top of a quire and are part of the main quire. Subquires are distinct and have their own number (i.e., the first subquire in quire 2 will be numbered 2.1). If you want to add leaves and then incorporate them into the quire, you will have to redo the conjoins (see the next section).
 
 # Conjoins
 
