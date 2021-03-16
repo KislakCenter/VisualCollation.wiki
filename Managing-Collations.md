@@ -31,7 +31,7 @@ The VCEditor collation workspace features three visualization modes.
 
 This mode allows you to build your collation on a visual map.
 
-/images/viscoll-collations-mode-01.png
+[[/images/viscoll-collations-mode-01.png]]
 
 1.  The interactive visual map.
 2.  An active selected leaf or side of the leaf.
@@ -42,7 +42,7 @@ This mode allows you to build your collation on a visual map.
 
 This mode allows you to build your collation on an item-by-item basis.
 
-/images/viscoll-collations-mode-02.png
+[[/images/viscoll-collations-mode-02.png]]
 
 1.  The interactive visual map.
 2.  An active selected leaf.
