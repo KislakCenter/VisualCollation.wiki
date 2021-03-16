@@ -3,7 +3,7 @@
 * [The Global Idea](#the-global-idea)
 * [The VCEditor Collation Workspace](#the-vceditor-collation-workspace)
 * [Making a Selection](#making-a-selection)
-* [Adding and Deleting Groups](#adding-and-deleting-groups)
+* [Adding and Deleting Quires and Subquires](#adding-and-deleting-quires-and-subquires)
 * [Adding and Deleting Leaves](#adding-and-deleting-leaves)
 * [Conjoins](#conjoins)
 * [Generating Folio or Page Numbers](#generating-folio-or-page-numbers)
@@ -69,21 +69,27 @@ To select multiple groups or leaves (type cannot be mixed), you can do one of th
 * By holding down Ctrl while clicking on multiple groups/leaves/sides, which may or may not be consecutive. This will select all the groups/leaves/sides you clicked on.
 * By selecting an option under "Selector" in the side menu. This will select all entities in the project specified by the option you chose.
 
-# Adding and Deleting Subquires
+# Adding and Deleting Quires and Subquires
 
-To add a new group to an empty project, select "Add New Group" in Visual or Tabular Mode.
+To add a new quire to an empty project, select "Add New Group" in Visual or Tabular Mode.
 
 [[/images/viscoll-add-group-00.png]]
 
-Te add a new group to an existing project, select a group and click "Add", then specify whether you would like to add a new group above, below or inside the selected group.
+Te add a new quire to an existing project, select a quire and click "Add", then specify whether you would like to add a new group above or below the selected quire.
 
 [[/images/viscoll-add-group-01.png]]
 
 [[/images/viscoll-add-group-02.png]]
 
-In either case, you can specify how many groups to insert, and optionally how many leaves are in each and whether they are conjoined. Finish by selecting "Submit".
+In either case, you can specify how many quires to insert, and optionally how many leaves are in each and whether they are conjoined. Finish by selecting "Submit".
 
 [[/images/viscoll-add-group-03.png]]
+
+To add a subquire (that is, a quire nested inside another quire), select the parent quire and click "Add", then specify you would like to add a new quire inside the selected quire.
+
+[[/images/viscoll-add-group-04.png]]
+
+Specify how many leaves are in the quire and whether it is conjoined. Finish by selecting "Submit".
 
 # Adding and Deleting Leaves
 
