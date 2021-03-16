@@ -87,9 +87,11 @@ In either case, you can specify how many quires to insert, and optionally how ma
 
 To add a subquire (that is, a quire nested inside another quire), select the parent quire and click "Add", then specify you would like to add a new quire inside the selected quire.
 
-[[/images/viscoll-add-group-04.png]]
+/images/viscoll-add-group-04.png
 
 Specify how many leaves are in the quire and whether it is conjoined. Finish by selecting "Submit".
+
+/images/viscoll-add-group-05.png
 
 # Adding and Deleting Leaves
 
