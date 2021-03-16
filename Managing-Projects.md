@@ -1,22 +1,22 @@
 # Table of Contents
 
 * [Creating a New Project](#creating-a-new-project)
-* [Duplicating a Project](#duplicating-a-project)
+* [Cloning a Project](#cloning-a-project)
 * [Editing a Project's Title, Shelfmark or Date](#editing-a-projects-title-shelfmark-or-date)
 * [Deleting a Project](#deleting-a-project)
 
 # Creating a New Project
 
-To create a new project, select "New" from the main menu, then select "Create new".
+To create a new collation, select "New" from the main menu, then select "Create new".
 
 [[/images/viscoll-create-project-02.png]]
 
-Enter the project's title (mandatory), shelfmark (mandatory) and date (optional), then select "Next". You can then select "Start with an empty project" to finish, or select "pre-populate with quires" to add structural content to your project.
+Enter the title of the manuscript (mandatory), shelfmark of the manuscript (mandatory) and date of the manuscript (optional), then select "Next". You can then select "Start with an empty project" to finish, or select "pre-populate with quires" to add structural content to your project.
 
 [[/images/viscoll-create-project-03.png]]
 [[/images/viscoll-create-project-04.png]]
 
-If you chose "pre-populate with quires", you can add groups of leaves to your project. Specify the number of quires and the leafs per quire, then select "Add". You can do this multiple times with different numbers of leafs, for example one quire of 10 followed by another of 8. Note that if you specify a conjoined quire with an odd number of leaves, you must also indicate which leaf is unconjoined.
+If you chose "pre-populate with quires", you can add groups of leaves to your project. Specify the number of quires and the number of leaves per quire, then select "Add". You can do this multiple times with different numbers of leaves, for example one quire of 10 followed by another of 8. Note that if you specify a conjoined quire with an odd number of leaves, you must also indicate which leaf is unconjoined. If multiple leaves are unconjoined you will be able to specify with more detail in the main collation editing interface.
 
 [[/images/viscoll-create-project-05.png]]
 
@@ -32,7 +32,7 @@ Finally, select "Finish" to complete setting up your project.
 
 [[/images/viscoll-create-project-06.png]]
 
-# Duplicating a Project
+# Cloning a Project
 
 To duplicate a project, select "New" from the main menu, then select "Clone".
 
@@ -44,7 +44,7 @@ Type in the name of the project to clone, then select "Clone".
 
 # Editing a Project's Title, Shelfmark or Date
 
-To edit a project's title, shelfmark or date, return to the main menu, then select the project you wish the rename. Select the project property that you wish to edit, type a new value and then click the check mark to confirm.
+To edit a project's title, shelfmark or date, return to the main menu, then select the project you wish to rename. Select the project property that you wish to edit, type a new value and then click the check mark to confirm.
 
 [[/images/viscoll-edit-project-01.png]]
 
@@ -54,4 +54,4 @@ To delete a project, click on the project in the main menu, then select "Delete 
 
 [[/images/viscoll-delete-project-01.png]]
 
-You will then be asked whether you wish to delete the project. Select "Yes" to confirm.
+You will then be asked whether you wish to delete the project. If you also want to delete images used in the project that aren't used elsewhere, check the checkbox. Select "Yes" to confirm.

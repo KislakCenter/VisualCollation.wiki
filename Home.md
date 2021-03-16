@@ -33,7 +33,7 @@ Welcome to the Viscoll Wiki!
   * [Sewing and Tacketing](Managing-Collations#sewing-and-tacketing)
   * [Tabulating Leaf Attributes](Managing-Collations#tabulating-leaf-attributes)
   * [Filtering](Managing-Collations#filtering)
-* [[Managing Notes]]
+* [[Managing Taxonomies]]
   * [Attaching Notes](Managing-Notes#attaching-notes)
   * [Detaching Notes](Managing-Notes#detaching-notes)
   * [Creating Standalone Notes](Managing-Notes#creating-standalone-notes)

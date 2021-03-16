@@ -9,7 +9,7 @@
 
 # The Image Manager
 
-You can add images to your project to build interactive virtual previews. These images can be uploaded and accessed from the Image Manager. Select "Images" from the side menu, then switch to the "Manage Images" tab from the top bar.
+You can add images to your project to build interactive virtual previews. These images can be uploaded and accessed from the Image Manager. When you are logged into a project, select "Images" from the side menu, then switch to the "Manage Images" tab from the top bar.
 
 [[/images/viscoll-image-manager.png]]
 
@@ -25,7 +25,7 @@ Your images will appear as a collection named "Uploaded Images".
 
 ## Importing Images from IIIF (International Image Interoperability Framework)
 
-In addition to uploading your own images, you can also fetch scalable images referenced by IIIF manifest files. Simply enter the manifest's URL, then click "Add" to continue. Note that this must be a URL that the Viscoll app's hosting server can access (e.g. it will not work for a manifest served from 127.0.0.1 if Viscoll is installed on your institution's server).
+In addition to uploading your own images, you can also fetch scalable images referenced by IIIF manifest files. Simply enter the manifest's URL, then click "Add" to continue. VCEditor requires securely served manifests (ones where the URL begins with https) - if you have trouble uploading a IIIF manifest and it begins with http only, try adding an "s" at the end.
 
 [[/images/viscoll-upload-images-03.png]]
 

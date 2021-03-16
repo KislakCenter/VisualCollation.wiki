@@ -8,7 +8,7 @@
 
 # Logging In
 
-To sign into your account, visit the home page of the app and select "Login"
+To sign into your account, visit the VCEditor webpage (https://vceditor.library.upenn.edu/) and select "Login"
 
 [[/images/viscoll-login-account-01.png]]
 
