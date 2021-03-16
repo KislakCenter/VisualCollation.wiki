@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [The Global Idea](#the-global-idea)
-* [The Viscoll Collation Workspace](#the-viscoll-collation-workspace)
+* [The VCEditor Collation Workspace](#the-vceditor-collation-workspace)
 * [Making a Selection](#making-a-selection)
 * [Adding and Deleting Groups](#adding-and-deleting-groups)
 * [Adding and Deleting Leaves](#adding-and-deleting-leaves)
