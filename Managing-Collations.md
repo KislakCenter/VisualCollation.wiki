@@ -23,9 +23,9 @@ VCEditor models the collation structure of a manuscript by decomposing it into t
 
 Once a collation is built, VCEditor can export it in several formats: JSON, VisColl XML, a full diagram in PNG, SVG (individual files for each quire), a text file with collation formulas [although this isn't working at the moment], or HTML for presenting on a website.
 
-# The Viscoll Collation Workspace
+# The VCEditor Collation Workspace
 
-The Viscoll collation workspace features three visualization modes.
+The VCEditor collation workspace features three visualization modes.
 
 ## Visual Mode
 
