@@ -177,15 +177,21 @@ Drag a line across the conjoins to sew or tacket.
 
 [[/images/viscoll-edit-attributes-03.png]]
 
+[[/images/viscoll-edit-attributes-04.png]]
+
 ### In Tabular Mode
 
 Select a group of conjoined leaves, then click the + button for sewing or tacketing.
 
-[[/images/viscoll-edit-attributes-04.png]]
+[[/images/viscoll-edit-attributes-05.png]]
 
 Specify the starting and ending leaves, then click "Submit".
 
-[[/images/viscoll-edit-attributes-05.png]]
+[[/images/viscoll-edit-attributes-06.png]]
+
+[[/images/viscoll-edit-attributes-07.png]]
+
+[[/images/viscoll-edit-attributes-08.png]]
 
 # Tabulating Leaf Attributes
 
