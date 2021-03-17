@@ -1,17 +1,49 @@
 # Table of Contents
 
-* [Attaching Notes](#attaching-notes)
-* [Detaching Notes](#detaching-notes)
-* [Creating Standalone Notes](#creating-standalone-notes)
-* [Managing Note Types](#managing-note-types)
+* [Managing Taxonomies](#managing-taxonomies)
+* [Attaching Terms](#attaching-terms)
+* [Detaching Terms](#detaching-terms)
+* [Limitations of Taxonomies](#limitations-of-taxonomies)
 
-# Attaching Notes
+# Managing Taxonomies
 
-To attach a note, go to Visual Mode or Tabular Mode and select a group, leaf, or side. Then select "+" under notes. You will be presented with this form:
+We use taxonomies to organize terms into groups (e.g. hands, inks, citations, etc.). To add a new taxonomy, select "Taxonomies" from the side menu and switch to the "Edit Taxonomies" tab. You will be presented with this form:
+
+[[/images/viscoll-create-notetype-01.png]]
+
+Enter the note type's name, then select "Create" to complete.
+
+To add terms to a taxonomy, switch to the "Manage Terms" tab. You will be presented with this form:
+
+/images/viscoll-create-terms-01.png
+
+For each term, provide
+
+* A Title
+* Which taxonomy the term belongs in
+* Description - not required, but good to have if it isn't obvious
+* URI - provide if the term comes from an existing taxonomy, e.g., Ligatus, or the Getty Art and Architecture Thesaurus
+* Whether or not you want to term to show in the final diagram
+
+Terms will display after they are created.
+
+/images/viscoll-create-terms-02.png
+
+# Attaching Terms
+
+To attach a term, go to Visual Mode or Tabular Mode and select a group, leaf, or side. Then select "+" under Terms (for a single leaf) or Terms in common (for multiple leaves). 
+
+/images/viscoll-attach-note-00.png
+
+You will be presented with this form:
 
 [[/images/viscoll-attach-note-01.png]]
 
-Enter the title of the note (required), then specify its type (optional) and description (optional). When you are done, select "Create & Attach Note".
+Enter the title of the term, which should appear in the drop-down menu. Select "Attach Term". 
+
+[[/images/viscoll-attach-note-02.png]]
+
+If it doesn't appear in a taxonomy already, you will have the option to add it through that form. When you are done, select "Create & Attach Term".
 
 [[/images/viscoll-attach-note-02.png]]
 
@@ -29,7 +61,7 @@ You can also detach notes common to multiple groups, leafs or sides. While selec
 
 [[/images/viscoll-detach-note-02.png]]
 
-# Creating Standalone Notes
+# Limitations of Taxonomies
 
 To create a new standalone note, select "Notes" from the side menu, switch to the "Manage Notes" tab and select "+ Create New Note". You will be presented with this form:
 
@@ -37,10 +69,3 @@ To create a new standalone note, select "Notes" from the side menu, switch to th
 
 Enter the title (required), type (required) and description (optional), then select "Create" to complete.
 
-# Managing Note Types
-
-You can use note types to specify different kinds of properties while creating notes (e.g. hands, inks, citations, etc.). To add a note type, select "Notes" from the side menu and switch to the "Edit Note Types" tab. You will be presented with this form:
-
-[[/images/viscoll-create-notetype-01.png]]
-
-Enter the note type's name, then select "Create" to complete.
