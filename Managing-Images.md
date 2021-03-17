@@ -47,6 +47,10 @@ You can also hold down Shift while clicking to select a range of sides or images
 
 [[/images/viscoll-upload-images-05b.png]]
 
+To add images from IIIF manifests, click on "Uploaded Images" to access a drop-down and select the IIIF manifest. Map as above.
+
+[[/images/viscoll-upload-images-05c.png]]
+
 When you are done mapping, there must be an equal number of matched sides and images. Here is an example of a valid mapping:
 
 [[/images/viscoll-upload-images-06.png]]
@@ -69,11 +73,11 @@ To apply your changes, click "Submit Mapping" to confirm.
 
 ## In Visual and Tabular Mode
 
-When you select a leaf with images linked to any of its sides, the linked images appear in the leaf's properties box as thumbnails.
+When you select a leaf with images linked to any of its sides, the linked images of the recto and verso appear in the leaf's properties box as thumbnails.
 
 [[/images/viscoll-view-images-01.png]]
 
-Clicking the thumbnails allows you to view the image in greater detail using the OpenSeadragon zoomable viewer.
+Clicking the thumbnails allows you to view the images in greater detail using the OpenSeadragon zoomable viewer.
 
 [[/images/viscoll-view-images-02.png]]
 
