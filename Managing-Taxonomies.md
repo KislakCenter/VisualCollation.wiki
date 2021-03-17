@@ -11,7 +11,7 @@ We use taxonomies to organize terms into groups (e.g. hands, inks, citations, et
 
 [[/images/viscoll-create-notetype-01.png]]
 
-Enter the note type's name, then select "Create" to complete.
+Enter the name of the taxonomy, then select "Create" to complete.
 
 To add terms to a taxonomy, switch to the "Manage Terms" tab. You will be presented with this form:
 
