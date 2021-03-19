@@ -45,9 +45,7 @@ Welcome to the Viscoll Wiki!
   * [Linking Images](Managing-Images#linking-images)
   * [Unlinking Images](Managing-Images#unlinking-images)
   * [Viewing Linked Images](Managing-Images#viewing-linked-images)
-* [[Importing and Exporting]]
-  * [Exporting Projects](Importing-and-Exporting#exporting-projects)
-  * [Importing Projects](Importing-and-Exporting#importing-projects)
+* [[Exporting Projects]]
 * [[Undo and Redo]]
 
 # For Administrators
