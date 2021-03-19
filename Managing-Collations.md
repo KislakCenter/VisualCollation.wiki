@@ -99,7 +99,15 @@ To delete a quire or a subquire, select it and click "Delete".
 
 # Adding and Deleting Leaves
 
-To add new leaves, select a group in Visual or Tabular Mode, then select "Add" > "Add Leaf(s) Inside".
+To add leaves inside a quire, select a leaf in Visual or Tabular Mode, then select "Add".
+
+[[/images/viscoll-add-leaf-04.png]]
+
+Specify whether to add the new leaves above or below the selected leaf, then indicate the number of leaves to insert and whether they are conjoined, then select "Submit".
+
+[[/images/viscoll-add-leaf-05.png]]
+
+To add new leaves at the front of a quire, select a quire in Visual or Tabular Mode, then select "Add" > "Add Leaf(s) Inside".
 
 [[/images/viscoll-add-leaf-01.png]]
 
@@ -109,7 +117,9 @@ Specify the number of leaves to insert and whether they are conjoined, then sele
 
 [[/images/viscoll-add-leaf-03.png]]
 
-When you add groups of leaves, vs. adding subquires, leaves are always added at the top of a quire and are part of the main quire. Subquires are distinct and have their own number (i.e., the first subquire in quire 2 will be numbered 2.1). If you want to add leaves and then incorporate them into the quire, you will have to redo the conjoins (see the next section).
+When you use the "Add Leaf(s) Inside" function, leaves are always added at the top of a quire and are part of the main quire. Groups of leaves added inside a quire are also considered to be part of that quire. Subquires are distinct and have their own number (i.e., the first subquire in quire 2 will be numbered 2.1) and can be selected separately from the parent quire. 
+
+If you want to add leaves and then incorporate them into the quire, you will have to redo the conjoins (see the next section).
 
 # Conjoins
 
@@ -178,6 +188,12 @@ Drag a line across the conjoins to sew or tacket.
 [[/images/viscoll-edit-attributes-03.png]]
 
 [[/images/viscoll-edit-attributes-04.png]]
+
+You can draw the sewing line anywhere on a quire, and the line need not pass through all of the bifolia.
+
+[[/images/viscoll-edit-attributes-09.png]]
+
+[[/images/viscoll-edit-attributes-10.png]]
 
 ### In Tabular Mode
 
