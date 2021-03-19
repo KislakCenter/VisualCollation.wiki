@@ -99,7 +99,15 @@ To delete a quire or a subquire, select it and click "Delete".
 
 # Adding and Deleting Leaves
 
-To add new leaves, select a group in Visual or Tabular Mode, then select "Add" > "Add Leaf(s) Inside".
+To add leaves inside a quire, select a leaf in Visual or Tabular Mode, then select "Add".
+
+[[/images/viscoll-add-leaf-04.png]]
+
+Specify whether to add the new leaves above or below the selected leaf, then indicate the number of leaves to insert and whether they are conjoined, then select "Submit".
+
+[[/images/viscoll-add-leaf-05.png]]
+
+To add new leaves at the front of a quire, select a quire in Visual or Tabular Mode, then select "Add" > "Add Leaf(s) Inside".
 
 [[/images/viscoll-add-leaf-01.png]]
 
