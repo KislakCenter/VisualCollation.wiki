@@ -117,7 +117,9 @@ Specify the number of leaves to insert and whether they are conjoined, then sele
 
 [[/images/viscoll-add-leaf-03.png]]
 
-When you add groups of leaves, vs. adding subquires, leaves are always added at the top of a quire and are part of the main quire. Subquires are distinct and have their own number (i.e., the first subquire in quire 2 will be numbered 2.1). If you want to add leaves and then incorporate them into the quire, you will have to redo the conjoins (see the next section).
+When you use the "Add Leaf(s) Inside" function, leaves are always added at the top of a quire and are part of the main quire. Groups of leaves added inside a quire are also considered to be part of that quire. Subquires are distinct and have their own number (i.e., the first subquire in quire 2 will be numbered 2.1) and can be selected separately from the parent quire. 
+
+If you want to add leaves and then incorporate them into the quire, you will have to redo the conjoins (see the next section).
 
 # Conjoins
 
