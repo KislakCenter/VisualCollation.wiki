@@ -9,7 +9,7 @@ To export a project, select the caret on "Export" in the side menu to expand the
 
 [[/images/viscoll-export-project-00.png]]
 
-Select one of the options. For JSON and Viscoll XML, you will be given a choice to download the export as a file or copy it to your clipboard. For PNG, you will be taken directly to a download.
+Select one of the options. For JSON, Viscoll XML, SVG, and Formula you will be given a choice to download the export as a file or copy it to your clipboard. For PNG and HTML, you will be taken directly to a download.
 
 [[/images/viscoll-export-project-01.png]]
 
