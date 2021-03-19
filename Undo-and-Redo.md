@@ -1,4 +1,4 @@
-The undo/redo functionality is available in the Image Collections page in the dashboard, and in Collation manager, Notes manager and Image manager in the project edit page. The undo and redo buttons are located at the top bar (see image below). Shortcut keys are also available: `CTRL+Z` for undo and `CTRL+Y` for redo.  For Mac users, `CMD+Z` and `CMD+Y` are available.  
+The undo/redo functionality is available in the Image Collections Manager in the dashboard, and in Collation manager, Taxonomies manager and Image manager in the project edit page. The undo and redo buttons are located at the top bar (see image below). Shortcut keys are also available: `CTRL+Z` for undo and `CTRL+Y` for redo.  For Mac users, `CMD+Z` and `CMD+Y` are available.  
 
 [[/images/undoredo.png]]
 
