@@ -26,8 +26,6 @@ For each term, provide
 
 Terms will display after they are created.
 
-[[/images/viscoll-create-terms-02.png]]
-
 # Attaching Terms
 
 To attach a term, go to Visual Mode or Tabular Mode and select a group, leaf, or side. Then select "+" under Terms. 
