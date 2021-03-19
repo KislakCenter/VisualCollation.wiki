@@ -26,8 +26,6 @@ For each term, provide
 
 Terms will display after they are created.
 
-[[/images/viscoll-create-terms-02.png]]
-
 # Attaching Terms
 
 To attach a term, go to Visual Mode or Tabular Mode and select a group, leaf, or side. Then select "+" under Terms. 
@@ -49,6 +47,10 @@ If it doesn't appear in a taxonomy already, you will have the option to add it t
 You can also attach a term to multiple groups, leafs or sides at once. While selecting, hold down Shift (to select a whole range) or Ctrl (to select individual elements) and click on the elements that you wish to attach a note to. Click on the "+" under Terms in Common. Then create the note as above.
 
 [[/images/viscoll-attach-note-04.png]]
+
+If you selected "Show in Diagram" when you created the term, the term will appear in the diagram. Multiple terms can display on one leaf or quire (as in this example, where two text tags appear on Leaf 76).
+
+[[/images/viscoll-attach-note-05.png]]
 
 # Detaching Terms
 
