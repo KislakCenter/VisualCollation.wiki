@@ -1,4 +1,4 @@
-To export a project, select the caret on "Export" in the side menu to expand the options. 3 options are currently supported:
+To export a project, select the caret on "Export" in the side menu to expand the options. Six options are currently supported:
 
 * JSON: This is the native format of the app, recommended for backups and transfers between installations.
 * VisColl XML: This is the native format of the VisColl Data Model (more on the [VisColl website](http://viscoll.org)).
