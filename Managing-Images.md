@@ -32,7 +32,7 @@ In addition to uploading your own images, you can also fetch scalable images ref
 
 [[/images/viscoll-upload-images-03.png]]
 
-Your images will appear as a collection with the same name as the label on the manifest.
+Your images will appear as a collection with the same name as the label on the manifest. You can change a collection name by clicking on the name and typing in a new one.
 
 [[/images/viscoll-upload-images-04.png]]
 
