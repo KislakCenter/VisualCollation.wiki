@@ -14,7 +14,7 @@ Enter the name of the taxonomy, then select "Create" to complete.
 
 To add terms to a taxonomy, switch to the "Manage Terms" tab. You will be presented with this form:
 
-/images/viscoll-create-terms-01.png
+[[/images/viscoll-create-terms-01.png]]
 
 For each term, provide
 
@@ -26,13 +26,13 @@ For each term, provide
 
 Terms will display after they are created.
 
-/images/viscoll-create-terms-02.png
+[[/images/viscoll-create-terms-02.png]]
 
 # Attaching Terms
 
 To attach a term, go to Visual Mode or Tabular Mode and select a group, leaf, or side. Then select "+" under Terms. 
 
-/images/viscoll-attach-note-00.png
+[[/images/viscoll-attach-note-00.png]]
 
 You will be presented with this form:
 
