@@ -34,10 +34,9 @@ Welcome to the Viscoll Wiki!
   * [Tabulating Leaf Attributes](Managing-Collations#tabulating-leaf-attributes)
   * [Filtering](Managing-Collations#filtering)
 * [[Managing Taxonomies]]
-  * [Attaching Notes](Managing-Notes#attaching-notes)
-  * [Detaching Notes](Managing-Notes#detaching-notes)
-  * [Creating Standalone Notes](Managing-Notes#creating-standalone-notes)
-  * [Managing Note Types](Managing-Notes#managing-note-types)
+  * [Managing Taxonomies](#managing-taxonomies)
+  * [Attaching Terms](#attaching-terms)
+  * [Detaching Terms](#detaching-terms)
 * [[Managing Images]]
   * [The Image Manager](Managing-Images#the-image-manager)
     * [Uploading Images](Managing-Images#uploading-images)
