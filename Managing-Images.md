@@ -6,6 +6,9 @@
 * [Linking Images](#linking-images)
 * [Unlinking Images](#unlinking-images)
 * [Viewing Linked Images](#viewing-linked-images)
+* [The Image Collections Manager](#the-image-collections-manager)
+
+There are two places to manage images in VCEditor: The Image Manager and the Image Collections Manager. An Image Manager is available in each Collation project to manage images for that project, while the Image Collections Manager is an umbrella manager over images for all Collation projects.
 
 # The Image Manager
 
@@ -86,3 +89,37 @@ Clicking the thumbnails allows you to view the images in greater detail using th
 In Viewing Mode, select "Image Viewer" to show the OpenSeadragon zoomable viewer. Click on any leaf to view the images linked to the two sides of the selected leaf.
 
 [[/images/viscoll-view-images-03.png]]
+
+# The Image Collections Manager
+
+When you are logged into VCEditor and on the main page, select Image Collections in the side menu. All images in all collections will automatically display.
+
+[[/images/viscoll-view-image-collections-01.png]]
+
+Click on Show All Images to select images to view. You can select Show orphaned images (image files that aren't attached to a Collation project) or images for any project. 
+
+[[/images/viscoll-view-image-collections-02.png]]
+
+Images and image collections can be shared between projects. First, select the images. Then click on the line above Delete to access the list of projects. Click on one to share images. The new collection will appear as buttons under Projects in Common.
+
+[[/images/viscoll-view-image-collections-03.png]]
+
+To remove images from a collation, click the x on the collation project's button.
+
+[[/images/viscoll-view-image-collections-04.png]]
+
+To unselect all checked images, click Clear Selection.
+
+[[/images/viscoll-unselect-images-01.png]]
+
+To bulk delete images, select the image files to delete and click Delete.
+
+[[/images/viscoll-bulk-delete-images-01.png]]
+
+To upload images in the Image Collections Manager, first click on Show All Images to bring up the Upload images section in the right side menu, then upload images by browsing your computer. (Upload IIIF manifests in the collation-specific Image Manager only)
+
+[[/images/viscoll-upload-image-collections-01.png]]
+
+New images are added at the bottom of the list of images, scroll all the way down to find them or select Show orphaned images from the drop-down. Assign uploaded images to collation projects as described above.
+
+[[/images/viscoll-upload-image-collections-02.png]]
