@@ -48,6 +48,10 @@ You can also attach a term to multiple groups, leafs or sides at once. While sel
 
 [[/images/viscoll-attach-note-04.png]]
 
+If you selected "Show in Diagram" when you created the term, the term will appear in the diagram. Multiple terms can display on one leaf or quire (as in this example, where two text tags appear on Leaf 76).
+
+[[/images/viscoll-attach-note-05.png]]
+
 # Detaching Terms
 
 To detach a term, go to Visual Mode or Tabular Mode and select a group, leaf, or side. Then click "x" on the note that you wish to detach.
