@@ -189,6 +189,12 @@ Drag a line across the conjoins to sew or tacket.
 
 [[/images/viscoll-edit-attributes-04.png]]
 
+You can draw the sewing line anywhere on a quire, and the line need not pass through all of the bifolia.
+
+[[/images/viscoll-edit-attributes-09.png]]
+
+[[/images/viscoll-edit-attributes-10.png]]
+
 ### In Tabular Mode
 
 Select a group of conjoined leaves, then click the + button for sewing or tacketing.
