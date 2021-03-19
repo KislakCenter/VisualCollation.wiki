@@ -95,7 +95,7 @@ Specify how many leaves are in the quire and whether it is conjoined. Finish by 
 
 To delete a quire or a subquire, select it and click "Delete".
 
-/images/viscoll-delete-group-01.png
+[[/images/viscoll-delete-group-01.png]]
 
 # Adding and Deleting Leaves
 
@@ -107,7 +107,7 @@ Specify the number of leaves to insert and whether they are conjoined, then sele
 
 [[/images/viscoll-add-leaf-02.png]]
 
-/images/viscoll-add-leaf-03.png
+[[/images/viscoll-add-leaf-03.png]]
 
 When you add groups of leaves, vs. adding subquires, leaves are always added at the top of a quire and are part of the main quire. Subquires are distinct and have their own number (i.e., the first subquire in quire 2 will be numbered 2.1). If you want to add leaves and then incorporate them into the quire, you will have to redo the conjoins (see the next section).
 
@@ -139,17 +139,17 @@ Select "Folio numbers" or "Page numbers", then specify the value that you want t
 
 [[/images/generate_folio-page_02.png]]
 
-/images/generate_folio-page_03.png
+[[/images/generate_folio-page_03.png]]
 
 You can also renumber leaves, for example if you have added leaves or subquires. The process is the same: select all the leaves you want to renumber (you can renumber the entire manuscript, or only start with the unnumbered leaves and renumber to the end), then select the "Generate Folio/Page Numbers" button.
 
-/images/generate_folio-page_04.png
+[[/images/generate_folio-page_04.png]]
 
 Select "Folio numbers" or "Page numbers", then specify the value that you want to start the folio/page numbers with and then select "Submit".
 
-/images/generate_folio-page_05.png
+[[/images/generate_folio-page_05.png]]
 
-/images/generate_folio-page_06.png
+[[/images/generate_folio-page_06.png]]
 
 You can also edit individual folio or page numbers as attributes, see the next section.
 
