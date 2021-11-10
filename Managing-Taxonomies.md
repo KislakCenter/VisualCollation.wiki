@@ -44,7 +44,7 @@ If it doesn't appear in a taxonomy already, you will have the option to add it t
 
 [[/images/viscoll-attach-note-03.png]]
 
-You can also attach a term to multiple groups, leafs or sides at once. While selecting, hold down Shift (to select a whole range) or Ctrl (to select individual elements) and click on the elements that you wish to attach a note to. Click on the "+" under Terms in Common. Then create the note as above.
+You can also attach a term to multiple groups, leafs or sides at once. While selecting, hold down Shift (to select a whole range) or Ctrl (to select individual elements) and click on the elements that you wish to attach a term to. Click on the "+" under Terms in Common. Then create the term as above.
 
 [[/images/viscoll-attach-note-04.png]]
 
@@ -54,11 +54,11 @@ If you selected "Show in Diagram" when you created the term, the term will appea
 
 # Detaching Terms
 
-To detach a term, go to Visual Mode or Tabular Mode and select a group, leaf, or side. Then click "x" on the note that you wish to detach.
+To detach a term, go to Visual Mode or Tabular Mode and select a group, leaf, or side. Then click "x" on the term that you wish to detach.
 
 [[/images/viscoll-detach-note-01.png]]
 
-You can also detach notes common to multiple groups, leafs or sides. While selecting, hold down Shift (to select a whole range) or Ctrl (to select individual elements) and click on the elements that you wish to detach a note from. Then click "x" on the note that you wish to detach.
+You can also detach terms common to multiple groups, leafs or sides. While selecting, hold down Shift (to select a whole range) or Ctrl (to select individual elements) and click on the elements that you wish to detach a term from. Then click "x" on the term that you wish to detach.
 
 [[/images/viscoll-detach-note-02.png]]
 
