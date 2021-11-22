@@ -219,7 +219,7 @@ To hide the attribute column again, click on the eye icon again.
 
 # Filtering
 
-In all three modes, you can use the attribute filter to quickly find highlight and select groups, leaves, sides and/or notes.
+In all three modes, you can use the attribute filter to quickly find highlight and select groups, leaves, sides and/or terms.
 
 To toggle the attribute filter, click on the filter icon on the top bar.
 
@@ -229,7 +229,7 @@ The following search form will appear:
 
 [[/images/viscoll-filter-02.png]]
 
-* _Type:_ The type of entity to find. This can be Group, Leaf, Side or Note.
+* _Type:_ The type of entity to find. This can be Group, Leaf, Side or Term.
 * _Attribute:_ The attribute to filter by.
 * _Condition:_ The operator to use to compare with the given value. This can be "equals", "not equals", "contains" or "not contains", depending on the attribute.
 * _Value:_ The value to search by.
