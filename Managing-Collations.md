@@ -219,6 +219,8 @@ To hide the attribute column again, click on the eye icon again.
 
 # Filtering
 
+**Please note that as of November 23, 2021, the Filtering system may not work as expected. Specifically, the Term filtering, once engaged, filters the terms themselves, not the quires, leaves, or sides that the terms are attached to. So a search for Term = illustration and Term = Section Two, rather than filtering in all leaves from Section Two that have illustrations on them, will instead filter nothing. We are aware of this issue and we will be working on it. In the meantime, please be aware of the issue.**
+
 In all three modes, you can use the attribute filter to quickly find highlight and select groups, leaves, sides and/or terms.
 
 To toggle the attribute filter, click on the filter icon on the top bar.
