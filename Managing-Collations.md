@@ -17,7 +17,7 @@
 VCEditor models the collation structure of a manuscript by decomposing it into the following entities:
 
 * _Group:_ Any ordered set of leaves and/or subgroups bound in a cohesive unit. This can represent quires, chapters, sections, etc.
-* _Leaf:_ One single sheet of writing material extending outwards from the bound spine, with a recto side (upper) and a verso side (lower). Note that Viscoll treats a bifolium as two leaves associated with each other via a special "conjoined to" relationship.
+* _Leaf:_ One single sheet of writing material extending outwards from the bound spine, with a recto side (upper) and a verso side (lower). Note that the VisColl Data Model treats a bifolium as two leaves associated with each other via a special "conjoined to" relationship.
 * _Side:_ One side of a leaf. Can be recto (upper) or verso (lower).
 * _Term:_ A reusable tag with a title and description that can be applied to any number of groups, leaves and/or sides. Terms are organized into taxonomies. Taxonomies and terms can be configured in the TAXONOMIES tag on the left.
 
