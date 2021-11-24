@@ -93,7 +93,7 @@ Specify how many leaves are in the quire and whether it is conjoined. Finish by 
 
 [[/images/viscoll-add-group-05.png]]
 
-To delete a quire or a subquire, select it and click "Delete".
+To delete a quire or a subquire, select it and click "Delete". If you delete a quire that contains a subquire, the entire quire, including the subquire, will be deleted. 
 
 [[/images/viscoll-delete-group-01.png]]
 
