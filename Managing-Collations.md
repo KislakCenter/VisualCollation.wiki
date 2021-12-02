@@ -121,6 +121,8 @@ When you use the "Add Leaf(s) Inside" function, leaves are always added at the t
 
 If you want to add leaves and then incorporate them into the quire, you will have to redo the conjoins (see the next section).
 
+To delete a leaf, highlight the leaf, and then click "Delete". You can also select multiple leaves for deletion, either by selecting a range of leaves using the Shift key, or by holding down Ctrl while clicking on multiple leaves to select the leaves you clicked on, whether they are consecutive or not. Click "Delete" to delete all the selected leaves.
+
 # Conjoins
 
 Conjoins describe the contiguous attachment of pages within a quire. By default, conjoined leaves form a series of nested "U" shapes when viewed from the side. In the example below, Quire 1 contains 4 conjoined leaves and Quire 2 contains 4 unconjoined leaves.
