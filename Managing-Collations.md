@@ -154,7 +154,7 @@ To remove a leaf from a conjoin, select it in Visual or Tabular mode, then set i
 
 [[/images/viscoll-conjoins-05.png]]
 
-[![Conjoins](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Conjoins")
+[![Conjoins](https://yt-embed.herokuapp.com/embed?v=lijMZNCHZVI)](https://www.youtube.com/watch?v=lijMZNCHZVI "Conjoins")
 
 # Generating Folio or Page Numbers
 
@@ -180,7 +180,7 @@ Select "Folio numbers" or "Page numbers", then specify the value that you want t
 
 You can also edit individual folio or page numbers as attributes, see the next section.
 
-[![Generating Folio or Page Numbers](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Generating Folio or Page Numbers")
+[![Generating Folio or Page Numbers](https://yt-embed.herokuapp.com/embed?v=ukJR-oVw0hc)](https://www.youtube.com/watch?v=ukJR-oVw0hc "Generating Folio or Page Numbers")
 
 # Editing Attributes
 
@@ -192,7 +192,7 @@ To edit attributes in bulk, select two or more groups, leaves or sides (type can
 
 [[/images/viscoll-edit-attributes-01a.png]]
 
-[![Editing Attributes](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Editing Attributes")
+[![Editing Attributes](https://yt-embed.herokuapp.com/embed?v=bC8W30dUFQg)](https://www.youtube.com/watch?v=bC8W30dUFQg "Editing Attributes")
 
 ## Sewing and Tacketing
 
@@ -230,7 +230,7 @@ Specify the starting and ending leaves, then click "Submit".
 
 [[/images/viscoll-edit-attributes-08.png]]
 
-[![Sewing and Tacketing](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Sewing and Tacketing")
+[![Sewing and Tacketing](https://yt-embed.herokuapp.com/embed?v=H295Ci4esYs)](https://www.youtube.com/watch?v=H295Ci4esYs "Sewing and Tacketing")
 
 # Tabulating Leaf Attributes
 
