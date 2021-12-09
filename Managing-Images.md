@@ -16,7 +16,7 @@ You can add images to your project to build interactive virtual previews. These 
 
 [[/images/viscoll-image-manager.png]]
 
-[![The Image Manager](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "The Image Manager")
+[![The Image Manager](https://yt-embed.herokuapp.com/embed?v=cBcP6C0bA4M)](https://www.youtube.com/watch?v=cBcP6C0bA4M "The Image Manager")
 
 ## Uploading Images
 
@@ -28,7 +28,7 @@ Your images will appear as a collection named "Uploaded Images".
 
 [[/images/viscoll-upload-images-02.png]]
 
-[![Uploading Images](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Uploading Images")
+[![Uploading Images](https://yt-embed.herokuapp.com/embed?v=sfFPJo2ZUFw)](https://www.youtube.com/watch?v=sfFPJo2ZUFw "Uploading Images")
 
 ## Importing Images from IIIF (International Image Interoperability Framework)
 
@@ -40,7 +40,7 @@ Your images will appear as a collection with the same name as the label on the m
 
 [[/images/viscoll-upload-images-04.png]]
 
-[![Importing Images from IIIF](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Importing Images from IIIF")
+[![Importing Images from IIIF](https://yt-embed.herokuapp.com/embed?v=ranAgYG96wo)](https://www.youtube.com/watch?v=ranAgYG96wo "Importing Images from IIIF")
 
 # Linking Images
 
@@ -66,7 +66,7 @@ When you are done mapping, there must be an equal number of matched sides and im
 
 To apply your mapping, click "Submit Mapping" to start pairing the sides with images.
 
-[![Linking Images](https://yt-embed.herokuapp.com/embed?v=StTqXEQ2l-Y)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Linking Images")
+[![Linking Images](https://yt-embed.herokuapp.com/embed?v=XHmAkkYryfo)](https://www.youtube.com/watch?v=XHmAkkYryfo "Linking Images")
 
 # Unlinking Images
 
@@ -80,7 +80,7 @@ You can also hold down Shift while clicking to select a range of sides or images
 
 To apply your changes, click "Submit Mapping" to confirm.
 
-[![Unlinking Images](https://yt-embed.herokuapp.com/embed?v=StTqXEQ2l-Y)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Unlinking Images")
+[![Unlinking Images](https://yt-embed.herokuapp.com/embed?v=PMWs-77FvQA)](https://www.youtube.com/watch?v=PMWs-77FvQA "Unlinking Images")
 
 # Viewing Linked Images
 
@@ -100,7 +100,7 @@ In Viewing Mode, select "Image Viewer" to show the OpenSeadragon zoomable viewer
 
 [[/images/viscoll-view-images-03.png]]
 
-[![Viewing Linked Images](https://yt-embed.herokuapp.com/embed?v=StTqXEQ2l-Y)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Viewing Linked Images")
+[![Viewing Linked Images](https://yt-embed.herokuapp.com/embed?v=fFOaYXaNE14)](https://www.youtube.com/watch?v=fFOaYXaNE14 "Viewing Linked Images")
 
 # The Image Collections Manager
 
@@ -136,4 +136,4 @@ New images are added at the bottom of the list of images, scroll all the way dow
 
 [[/images/viscoll-upload-image-collections-02.png]]
 
-[![The Image Collections Manager](https://yt-embed.herokuapp.com/embed?v=StTqXEQ2l-Y)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "The Image Collections Manager")
+[![The Image Collections Manager](https://yt-embed.herokuapp.com/embed?v=https://youtu.be/AAZ3RFTsOO0)](https://www.youtube.com/watch?v=https://youtu.be/AAZ3RFTsOO0 "The Image Collections Manager")
