@@ -23,6 +23,8 @@ VCEditor models the collation structure of a manuscript by decomposing it into t
 
 Once a collation is built, VCEditor can export it in several formats: JSON, VisColl XML, a full diagram in PNG, SVG (individual files for each quire), a text file with collation formulas [although this isn't working at the moment], or HTML for presenting on a website.
 
+[![The Global Idea](https://yt-embed.herokuapp.com/embed?v=jlC5BpN8RE0)](https://www.youtube.com/watch?v=jlC5BpN8RE0 "The Global Idea")
+
 # The VCEditor Collation Workspace
 
 The VCEditor collation workspace features three visualization modes.
@@ -59,6 +61,8 @@ You can toggle the image viewer to view the recto and verso sides of a selected 
 
 [[/images/viscoll-collations-mode-04.png]]
 
+[![The Collation Workspace](https://yt-embed.herokuapp.com/embed?v=Ygw3md3UBj4)](https://www.youtube.com/watch?v=Ygw3md3UBj4 "The Collation Workspace")
+
 # Making a Selection
 
 To select a group or leaf, simply click on it. Clicking again deselects it.
@@ -68,6 +72,8 @@ To select multiple groups or leaves (type cannot be mixed), you can do one of th
 * By holding down Shift while clicking on two groups/leaves that are not consecutive. This will select all groups/leaves in the range, including the ones that are selected.
 * By holding down Ctrl while clicking on multiple groups/leaves/sides, which may or may not be consecutive. This will select all the groups/leaves/sides you clicked on.
 * By selecting an option under "Selector" in the side menu. This will select all entities in the project specified by the option you chose.
+
+[![Making a Selection](https://yt-embed.herokuapp.com/embed?v=LLYxaSKcLeY)](https://www.youtube.com/watch?v=LLYxaSKcLeY "Making a Selection")
 
 # Adding and Deleting Quires and Subquires
 
@@ -97,6 +103,11 @@ To delete a quire or a subquire, select it and click "Delete". If you delete a q
 
 [[/images/viscoll-delete-group-01.png]]
 
+[![Adding Quires to an Existing project](https://yt-embed.herokuapp.com/embed?v=5tGEVx_yKwA)](https://www.youtube.com/watch?v=5tGEVx_yKwA "Adding Quires to an Existing project")
+[![Adding Quires to an Empty Project](https://yt-embed.herokuapp.com/embed?v=BGlY1jht3eY)](https://www.youtube.com/watch?v=BGlY1jht3eY "Adding Quires to an Empty Project")
+[![Adding Subquires](https://yt-embed.herokuapp.com/embed?v=Z54eD2KGlJQ)](https://www.youtube.com/watch?v=Z54eD2KGlJQ "Adding Subquires")
+[![Deleting Quires](https://yt-embed.herokuapp.com/embed?v=EMUnEvG9-4M)](https://www.youtube.com/watch?v=EMUnEvG9-4M "Deleting Quires")
+
 # Adding and Deleting Leaves
 
 To add leaves inside a quire, select a leaf in Visual or Tabular Mode, then select "Add".
@@ -123,6 +134,8 @@ If you want to add leaves and then incorporate them into the quire, you will hav
 
 To delete a leaf, highlight the leaf, and then click "Delete". You can also select multiple leaves for deletion, either by selecting a range of leaves using the Shift key, or by holding down Ctrl while clicking on multiple leaves to select the leaves you clicked on, whether they are consecutive or not. Click "Delete" to delete all the selected leaves.
 
+[![Adding and Deleting Leaves](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Adding and Deleting Leaves")
+
 # Conjoins
 
 Conjoins describe the contiguous attachment of pages within a quire. By default, conjoined leaves form a series of nested "U" shapes when viewed from the side. In the example below, Quire 1 contains 4 conjoined leaves and Quire 2 contains 4 unconjoined leaves.
@@ -140,6 +153,8 @@ To remove a leaf from a conjoin, select it in Visual or Tabular mode, then set i
 [[/images/viscoll-conjoins-04.png]]
 
 [[/images/viscoll-conjoins-05.png]]
+
+[![Conjoins](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Conjoins")
 
 # Generating Folio or Page Numbers
 
@@ -165,6 +180,8 @@ Select "Folio numbers" or "Page numbers", then specify the value that you want t
 
 You can also edit individual folio or page numbers as attributes, see the next section.
 
+[![Generating Folio or Page Numbers](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Generating Folio or Page Numbers")
+
 # Editing Attributes
 
 To edit attributes, select a group, leaf or side, then simply select new values for attributes on the attributes you wish to change. Your changes will be saved automatically.
@@ -174,6 +191,8 @@ To edit attributes, select a group, leaf or side, then simply select new values 
 To edit attributes in bulk, select two or more groups, leaves or sides (type cannot be mixed). Tick the checkboxes beside the attribute(s) that you wish to change, then select a new value for each. Click "Submit Changes" to finish.
 
 [[/images/viscoll-edit-attributes-01a.png]]
+
+[![Editing Attributes](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Editing Attributes")
 
 ## Sewing and Tacketing
 
@@ -211,6 +230,8 @@ Specify the starting and ending leaves, then click "Submit".
 
 [[/images/viscoll-edit-attributes-08.png]]
 
+[![Sewing and Tacketing](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Sewing and Tacketing")
+
 # Tabulating Leaf Attributes
 
 In Tabular Mode, you can view leaf properties in table form. Select any leaf, then click on the eye icon next to an attribute to toggle it. Its value across all leaves will be shown as a column in the table.
@@ -218,6 +239,8 @@ In Tabular Mode, you can view leaf properties in table form. Select any leaf, th
 [[/images/viscoll-tabulate-attributes-01.png]]
 
 To hide the attribute column again, click on the eye icon again.
+
+[![Tabulating Leaf Attributes](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Tabulating Leaf Attributes")
 
 # Filtering
 
