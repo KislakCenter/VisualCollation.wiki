@@ -32,6 +32,8 @@ Finally, select "Finish" to complete setting up your project.
 
 [[/images/viscoll-create-project-06.png]]
 
+[![Creating a New Project](https://yt-embed.herokuapp.com/embed?v=P1gw8PXjirI)](https://www.youtube.com/watch?v=P1gw8PXjirI "Creating a New Project")
+
 # Cloning a Project
 
 To duplicate a project, select "New" from the main menu, then select "Clone".
@@ -42,11 +44,15 @@ Type in the name of the project to clone, then select "Clone".
 
 [[/images/viscoll-clone-project-02.png]]
 
+[![Cloning a Project](https://yt-embed.herokuapp.com/embed?v=lqIY_1W-KQM)](https://www.youtube.com/watch?v=lqIY_1W-KQM "Cloning a Project")
+
 # Editing a Project's Title, Shelfmark or Date
 
 To edit a project's title, shelfmark or date, return to the main menu, then select the project you wish to rename. Select the project property that you wish to edit, type a new value and then click the check mark to confirm.
 
 [[/images/viscoll-edit-project-01.png]]
+
+[![Editing a Project's Title, Shelfmark or Date](https://yt-embed.herokuapp.com/embed?v=Ko_rvn5v2us)](https://www.youtube.com/watch?v=Ko_rvn5v2us "Editing a Project's Title, Shelfmark or Date")
 
 # Deleting a Project
 
@@ -55,3 +61,5 @@ To delete a project, click on the project in the main menu, then select "Delete 
 [[/images/viscoll-delete-project-01.png]]
 
 You will then be asked whether you wish to delete the project. If you also want to delete images used in the project that aren't used elsewhere, check the checkbox. Select "Yes" to confirm.
+
+[![Deleting a Project](https://yt-embed.herokuapp.com/embed?v=rI-xmcEXoJU)](https://www.youtube.com/watch?v=rI-xmcEXoJU "Deleting a Project")
