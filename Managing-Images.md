@@ -136,4 +136,4 @@ New images are added at the bottom of the list of images, scroll all the way dow
 
 [[/images/viscoll-upload-image-collections-02.png]]
 
-[![The Image Collections Manager](https://yt-embed.herokuapp.com/embed?v=https://youtu.be/AAZ3RFTsOO0)](https://www.youtube.com/watch?v=https://youtu.be/AAZ3RFTsOO0 "The Image Collections Manager")
+[![The Image Collections Manager](https://yt-embed.herokuapp.com/embed?v=AAZ3RFTsOO0)](https://www.youtube.com/watch?v=AAZ3RFTsOO0 "The Image Collections Manager")
