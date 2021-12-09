@@ -16,6 +16,8 @@ You can add images to your project to build interactive virtual previews. These 
 
 [[/images/viscoll-image-manager.png]]
 
+[![The Image Manager](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "The Image Manager")
+
 ## Uploading Images
 
 To upload your own images, use the file selector under "Upload images" to choose image files from your system, then click "Upload" to continue.
@@ -26,6 +28,8 @@ Your images will appear as a collection named "Uploaded Images".
 
 [[/images/viscoll-upload-images-02.png]]
 
+[![Uploading Images](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Uploading Images")
+
 ## Importing Images from IIIF (International Image Interoperability Framework)
 
 In addition to uploading your own images, you can also fetch scalable images referenced by IIIF manifest files. Simply enter the manifest's URL, then click "Add" to continue. VCEditor requires securely served manifests (ones where the URL begins with https) - if you have trouble uploading a IIIF manifest and it begins with http only, try adding an "s" at the end.
@@ -35,6 +39,8 @@ In addition to uploading your own images, you can also fetch scalable images ref
 Your images will appear as a collection with the same name as the label on the manifest. You can change a collection name by clicking on the name and typing in a new one.
 
 [[/images/viscoll-upload-images-04.png]]
+
+[![Importing Images from IIIF](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Importing Images from IIIF")
 
 # Linking Images
 
@@ -60,6 +66,8 @@ When you are done mapping, there must be an equal number of matched sides and im
 
 To apply your mapping, click "Submit Mapping" to start pairing the sides with images.
 
+[![Linking Images](https://yt-embed.herokuapp.com/embed?v=StTqXEQ2l-Y)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Linking Images")
+
 # Unlinking Images
 
 To unlink an image, select "Images" from the side menu and switch to the "Map Images" tab. Click the - button on each pairing that you wish to unlink.
@@ -71,6 +79,8 @@ You can also hold down Shift while clicking to select a range of sides or images
 [[/images/viscoll-unlink-images-02.png]]
 
 To apply your changes, click "Submit Mapping" to confirm.
+
+[![Unlinking Images](https://yt-embed.herokuapp.com/embed?v=StTqXEQ2l-Y)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Unlinking Images")
 
 # Viewing Linked Images
 
@@ -89,6 +99,8 @@ Clicking the thumbnails allows you to view the images in greater detail using th
 In Viewing Mode, select "Image Viewer" to show the OpenSeadragon zoomable viewer. Click on any leaf to view the images linked to the two sides of the selected leaf.
 
 [[/images/viscoll-view-images-03.png]]
+
+[![Viewing Linked Images](https://yt-embed.herokuapp.com/embed?v=StTqXEQ2l-Y)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Viewing Linked Images")
 
 # The Image Collections Manager
 
@@ -123,3 +135,5 @@ To upload images in the Image Collections Manager, first click on Show All Image
 New images are added at the bottom of the list of images, scroll all the way down to find them or select Show orphaned images from the drop-down. Assign uploaded images to collation projects as described above.
 
 [[/images/viscoll-upload-image-collections-02.png]]
+
+[![The Image Collections Manager](https://yt-embed.herokuapp.com/embed?v=StTqXEQ2l-Y)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "The Image Collections Manager")
