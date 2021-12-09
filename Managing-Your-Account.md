@@ -16,11 +16,15 @@ Enter your email and password, then select "Submit" or press ENTER. Please note 
 
 [[/images/viscoll-login-account-02.png]]
 
+[![Logging In](https://yt-embed.herokuapp.com/embed?v=LcdmXKxQqLc)](https://www.youtube.com/watch?v=LcdmXKxQqLc "Logging In")
+
 # Logging Out
 
 To sign out of your account, click on your user avatar at the top-right corner, then select "Sign out". 
 
 [[/images/viscoll-logout-account-01.png]]
+
+[![Logging Out](https://yt-embed.herokuapp.com/embed?v=UJaXi2YvDAQ)](https://www.youtube.com/watch?v=UJaXi2YvDAQ "Logging Out")
 
 # Resetting a Forgotten Password
 
@@ -40,6 +44,8 @@ Click the "Change my password" link, then enter your new password twice and sele
 
 [[/images/viscoll-forgot-account-04.png]]
 
+[![Resetting a Forgotten Password](https://yt-embed.herokuapp.com/embed?v=lvQS5SlDpqM)](https://www.youtube.com/watch?v=lvQS5SlDpqM "Resetting a Forgotten Password")
+
 # Updating Account Details
 
 If you would like to update your account information, sign into your account, then click on your user icon at the top-right corner and select "Edit Profile".
@@ -54,6 +60,8 @@ To change your password, enter your current password once, then your new passwor
 
 [[/images/viscoll-edit-account-03.png]]
 
+[![Updating Account Details](https://yt-embed.herokuapp.com/embed?v=UP2pAA1sk2w)](https://www.youtube.com/watch?v=UP2pAA1sk2w "Updating Account Details")
+
 # Deleting Your Account
 
 If you no longer need your account, sign into your account, then click on your user icon at the top-right corner and select "Edit Profile".
@@ -67,3 +75,5 @@ In the profile information form, select "Delete Account".
 You will be asked whether you wish to delete your account. If you are sure, select "Yes" to proceed.
 
 *WARNING:* All your projects and information will be irreversibly removed.
+
+[![Deleting Your Account](https://yt-embed.herokuapp.com/embed?v=m3bfBRFHjvA)](https://www.youtube.com/watch?v=m3bfBRFHjvA "Deleting Your Account")
