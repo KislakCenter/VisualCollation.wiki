@@ -240,7 +240,7 @@ In Tabular Mode, you can view leaf properties in table form. Select any leaf, th
 
 To hide the attribute column again, click on the eye icon again.
 
-[![Tabulating Leaf Attributes](https://yt-embed.herokuapp.com/embed?v=6Q-MJHQpjMg)](https://www.youtube.com/watch?v=6Q-MJHQpjMg "Tabulating Leaf Attributes")
+[![Tabulating Leaf Attributes](https://yt-embed.herokuapp.com/embed?v=VxpB-DEqeio)](https://www.youtube.com/watch?v=VxpB-DEqeio "Tabulating Leaf Attributes")
 
 # Filtering
 
