@@ -26,6 +26,8 @@ For each term, provide
 
 Terms will display after they are created.
 
+[![Managing Taxonomies](https://yt-embed.herokuapp.com/embed?v=DJZ7U_TSz54)](https://www.youtube.com/watch?v=DJZ7U_TSz54 "Managing Taxonomies")
+
 # Attaching Terms
 
 To attach a term, go to Visual Mode or Tabular Mode and select a group, leaf, or side. Then select "+" under Terms. 
@@ -52,6 +54,8 @@ If you selected "Show in Diagram" when you created the term, the term will appea
 
 [[/images/viscoll-attach-note-05.png]]
 
+[![Attaching Terms](https://yt-embed.herokuapp.com/embed?v=AW75deEMCsc)](https://www.youtube.com/watch?v=AW75deEMCsc "Attaching Terms")
+
 # Detaching Terms
 
 To detach a term, go to Visual Mode or Tabular Mode and select a group, leaf, or side. Then click "x" on the term that you wish to detach.
@@ -62,3 +66,4 @@ You can also detach terms common to multiple groups, leafs or sides. While selec
 
 [[/images/viscoll-detach-note-02.png]]
 
+[![Detaching Terms](https://yt-embed.herokuapp.com/embed?v=OxYajZas7yg)](https://www.youtube.com/watch?v=OxYajZas7yg "Detaching Terms")
