@@ -102,6 +102,8 @@ Clicking on these will open an image view with the page image alongside the imag
 
 ![](https://64.media.tumblr.com/10ad2be34938507355bfeee203249a9e/74204ed69b98f1ef-eb/s1280x1920/f64713ce54ce88ac197e88b83a4e1be6c725d027.pnj)
 
+The same buttons appear in the Viewing Mode and Tabular Mode.
+
 ## In Viewing Mode
 
 In Viewing Mode, select "Image Viewer" to show the OpenSeadragon zoomable viewer. Click on any leaf to view the images linked to the two sides of the selected leaf.
