@@ -94,11 +94,11 @@ Clicking the thumbnails allows you to view the images in greater detail using th
 
 [[/images/viscoll-view-images-02.png]]
 
-As of March 2022, you can also view conjoined leaves using Bifolia View. When you select a leaf with images linked to any of its sides, you will have the option to view INNER BIFOLIA or OUTER BIFOLIA. 
+As of March 2022, you can also view conjoined leaves using Bifolia View. When you select a leaf that has a conjoin with images linked to any of its sides, you will have the option to view INNER BIFOLIA or OUTER BIFOLIA. This option will not be available for single leaves or for leaves without images mapped to them.
 
 ![](https://64.media.tumblr.com/3c275075791a81c4e06fccf6b755c9e4/74204ed69b98f1ef-7d/s1280x1920/8f8d19d5f798785573fcfb69a1df1dd4eac040e5.pnj)
 
-Clicking on these will open an image view with the page image alongside the image of the conjoined page.
+Clicking on these will open an image view with the page image alongside the image of the conjoined page. INNER BIFOLIA will display the side of the bifolia that faces inside the quire (i.e., the verso of the smaller-numbered leaf on the left and the recto of the larger-numbered leaf on the right), and OUTER BIFOLIA will display the side of the bifolio that faces the outside of the quire (i.e., the verso of the larger-numbered leaf on the left and the recto of the smaller-numbered leaf on the right).
 
 ![](https://64.media.tumblr.com/10ad2be34938507355bfeee203249a9e/74204ed69b98f1ef-eb/s1280x1920/f64713ce54ce88ac197e88b83a4e1be6c725d027.pnj)
 
