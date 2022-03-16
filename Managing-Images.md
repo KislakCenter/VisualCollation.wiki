@@ -106,6 +106,8 @@ Clicking on these will open an image view with the page image alongside the imag
 
 The same buttons appear in the Viewing Mode and Tabular Mode.
 
+[![Bifolia View](https://yt-embed.herokuapp.com/embed?v=S2j45SaGnfo)](https://www.youtube.com/watch?v=S2j45SaGnfo "Bifolia View")
+
 ## In Viewing Mode
 
 In Viewing Mode, select "Image Viewer" to show the OpenSeadragon zoomable viewer. Click on any leaf to view the images linked to the two sides of the selected leaf.
