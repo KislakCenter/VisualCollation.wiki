@@ -94,6 +94,12 @@ Clicking the thumbnails allows you to view the images in greater detail using th
 
 [[/images/viscoll-view-images-02.png]]
 
+As of March 2022, you can also view conjoined leaves using Bifolia View. When you select a leaf with images linked to any of its sides, you will have the option to view INNER BIFOLIA or OUTER BIFOLIA. 
+![](https://64.media.tumblr.com/3c275075791a81c4e06fccf6b755c9e4/74204ed69b98f1ef-7d/s1280x1920/8f8d19d5f798785573fcfb69a1df1dd4eac040e5.pnj)
+
+Clicking on these will open an image view with the page image alongside the image of the conjoined page.
+![](https://64.media.tumblr.com/10ad2be34938507355bfeee203249a9e/74204ed69b98f1ef-eb/s1280x1920/f64713ce54ce88ac197e88b83a4e1be6c725d027.pnj)
+
 ## In Viewing Mode
 
 In Viewing Mode, select "Image Viewer" to show the OpenSeadragon zoomable viewer. Click on any leaf to view the images linked to the two sides of the selected leaf.
