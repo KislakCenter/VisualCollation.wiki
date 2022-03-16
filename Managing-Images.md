@@ -68,6 +68,8 @@ To apply your mapping, click "Submit Mapping" to start pairing the sides with im
 
 [![Linking Images](https://yt-embed.herokuapp.com/embed?v=XHmAkkYryfo)](https://www.youtube.com/watch?v=XHmAkkYryfo "Linking Images")
 
+![](https://youtu.be/S2j45SaGnfo)
+
 # Unlinking Images
 
 To unlink an image, select "Images" from the side menu and switch to the "Map Images" tab. Click the - button on each pairing that you wish to unlink.
